@@ -1,0 +1,42 @@
+<html>
+<head>
+</head>
+
+<body>
+    <div class="language-container">
+        <h1>JavaScript</h1>
+        <p class="language-description">
+            JavaScript is the programming language of the Web. JavaScript adds
+            interactivity to the website that engages a user.
+        </p>
+        <button>Learn</button>
+    </div>
+</body>
+</html>
+
+
+.language-container {
+    background-color: lightgray;
+    text-align: center;
+    font-family: "Roboto";
+    padding: 40px;
+    color: blue;
+}
+
+h1 {
+    color: blue;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.language-description {
+    font-size: 20px;
+}
+
+button {
+    width: 100px;
+    height: 30px;
+    border-width: 0px;
+    border-radius: 5px;
+    background-color: orange;
+}
